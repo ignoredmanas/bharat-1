@@ -13,5 +13,6 @@ UCLASS()
 class BHARAT1_API ABharat1GameModeBase : public AGameModeBase
 {
 	GENERATED_BODY()
+	ABharat1GameModeBase();
 	
 };

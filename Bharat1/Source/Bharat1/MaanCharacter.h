@@ -13,6 +13,8 @@ class BHARAT1_API AMaanCharacter : public ACharacter
 
 public:
 	// Sets default values for this character's properties
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Camera")
+	class UCameraComponent* Camera;
 	AMaanCharacter();
 
 protected:

@@ -2,4 +2,9 @@
 
 
 #include "Bharat1GameModeBase.h"
+#include "MaanCharacter.h"
 
+ABharat1GameModeBase::ABharat1GameModeBase()
+{
+	DefaultPawnClass = AMaanCharacter::StaticClass();
+}
